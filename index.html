@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Communication Skills - Complete Guide</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap');
+        
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --success: #27ae60;
+            --warning: #f39c12;
+            --light: #ecf0f1;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: var(--primary);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #4facfe 75%, #00f2fe 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            padding: 20px;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 30px 90px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 80px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: "📢";
+            position: absolute;
+            font-size: 20rem;
+            opacity: 0.1;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-15deg);
+        }
+        
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            animation: fadeInDown 1s;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header .subtitle {
+            font-size: 1.8rem;
+            font-weight: 300;
+            opacity: 0.95;
+            animation: fadeIn 1.5s;
+            position: relative;
+            z-index: 1;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .content {
+            padding: 50px;
+        }
+        
+        .section {
+            margin: 60px 0;
+            animation: slideUp 0.8s;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 30px;
+            border-left: 8px solid var(--secondary);
+            padding-left: 25px;
+            font-weight: 700;
+        }
+        
+        .card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 20px;
+            padding: 35px;
+            margin: 25px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.4s;
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .triangle {
+            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 20px;
+            margin: 30px 0;
+            box-shadow: 0 15px 40px rgba(52,152,219,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .triangle::after {
+            content: "▲";
+            position: absolute;
+            font-size: 15rem;
+            opacity: 0.1;
+            right: -50px;
+            bottom: -50px;
+            transform: rotate(45deg);
+        }
+        
+        .elements-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin: 30px 0;
+        }
+        
+        .element-box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .element-box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--secondary), var(--accent));
+        }
+        
+        .element-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+        }
+        
+        .element-icon {
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .element-label {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .process-stage {
+            background: linear-gradient(135deg, #fff 0%, #f8f9fa 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 25px 0;
+            border-left: 6px solid var(--success);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            position: relative;
+        }
+        
+        .process-stage::before {
+            content: attr(data-stage);
+            position: absolute;
+            top: -15px;
+            left: 30px;
+            background: linear-gradient(135deg, var(--success) 0%, #229954 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 0 4px 15px rgba(39,174,96,0.3);
+        }
+        
+        .barrier-box {
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe5e5 100%);
+            border-left: 5px solid var(--accent);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 25px 0;
+            box-shadow: 0 8px 20px rgba(231,76,60,0.1);
+        }
+        
+        .barrier-title {
+            font-size: 1.5rem;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .level-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px 0;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--warning);
+            transition: all 0.3s;
+        }
+        
+        .level-card:hover {
+            box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+            transform: translateX(10px);
+        }
+        
+        .importance-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .importance-box {
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--success);
+            box-shadow: 0 8px 20px rgba(39,174,96,0.1);
+        }
+        
+        .attribute-pill {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--secondary) 0%, #2980b9 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            margin: 8px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(52,152,219,0.3);
+            transition: all 0.3s;
+        }
+        
+        .attribute-pill:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(52,152,219,0.4);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+        
+        thead {
+            background: linear-gradient(135deg, var(--primary) 0%, #34495e 100%);
+            color: white;
+        }
+        
+        th {
+            padding: 20px;
+            text-align: left;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        
+        td {
+            padding: 18px 20px;
+            border-bottom: 1px solid #ecf0f1;
+        }
+        
+        tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .emoji {
+            font-size: 2rem;
+            margin-right: 10px;
+        }
+        
+        .tip-box {
+            background: linear-gradient(135deg, #fff9c4 0%, #fff59d 100%);
+            border-left: 5px solid var(--warning);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            box-shadow: 0 8px 20px rgba(243,156,18,0.15);
+        }
+        
+        .checklist {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 15px 0;
+        }
+        
+        .checklist li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #ecf0f1;
+        }
+        
+        .checklist li:last-child {
+            border-bottom: none;
+        }
+        
+        .summary-box {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 50px;
+            border-radius: 20px;
+            margin-top: 60px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(44,62,80,0.3);
+        }
+        
+        .summary-box h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+        
+        .toc {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .toc h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+        }
+        
+        .toc ul {
+            list-style: none;
+            columns: 2;
+            gap: 30px;
+        }
+        
+        .toc li {
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.1);
+            break-inside: avoid;
+        }
+        
+        .toc a {
+            color: var(--secondary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .toc a:hover {
+            color: var(--accent);
+            padding-left: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5rem;
+            }
+            
+            .elements-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .importance-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .toc ul {
+                columns: 1;
+            }
+            
+            .content {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>COMMUNICATION SKILLS</h1>
+            <div class="subtitle">Complete Definitive Guide</div>
+            <p style="font-size: 1.2rem; margin-top: 20px; opacity: 0.9;">Master the Art of Effective Communication</p>
+        </div>
+        
+        <div class="content">
+            <!-- TABLE OF CONTENTS -->
+            <div class="toc">
+                <h2>📋 Table of Contents</h2>
+                <ul>
+                    <li><a href="#elements">Basic Communication Elements</a></li>
+                    <li><a href="#skills">Good Communication Skills</a></li>
+                    <li><a href="#importance">Importance of Communication</a></li>
+                    <li><a href="#attributes">Attributes of Communication</a></li>
+                    <li><a href="#components">Components of Communication</a></li>
+                    <li><a href="#process">Communication Process</a></li>
+                    <li><a href="#levels">Levels of Communication</a></li>
+                    <li><a href="#barriers">Barriers to Communication</a></li>
+                    <li><a href="#summary">Summary & Key Takeaways</a></li>
+                </ul>
+            </div>
+            
+            <!-- SECTION 1: BASIC ELEMENTS -->
+            <div id="elements" class="section">
+                <h2 class="section-title">1. Basic Communication Elements</h2>
+                
+                <div class="triangle">
+                    <h3 style="font-size: 2rem; margin-bottom: 25px; text-align: center;">The Communication Triangle</h3>
+                    <p style="text-align: center; font-size: 1.2rem; margin-bottom: 30px;">Communication involves THREE fundamental elements:</p>
+                </div>
+                
+                <div class="elements-grid">
+                    <div class="element-box">
+                        <div class="element-icon">🔵</div>
+                        <div class="element-label">SENDER</div>
+                        <p>The person who initiates the communication</p>
+                    </div>
+                    <div class="element-box">
+                        <div class="element-icon">🟢</div>
+                        <div class="element-label">MESSAGE</div>
+                        <p>The information, ideas, or feelings being communicated</p>
+                    </div>
+                    <div class="element-box">
+                        <div class="element-icon">🔴</div>
+                        <div class="element-label">RECEIVER</div>
+                        <p>The person who receives and interprets the message</p>
+                    </div>
+                </div>
+                
+                <div class="tip-box">
+                    <strong>⚡ KEY POINT:</strong> All three elements MUST be present for communication to occur. If any one is missing, communication breaks down.
+                </div>
+            </div>
+            
+            <!-- SECTION 2: GOOD COMMUNICATION SKILLS -->
+            <div id="skills" class="section">
+                <h2 class="section-title">2. What are Good Communication Skills?</h2>
+                
+                <div class="card">
+                    <h3 class="card-title">Definition</h3>
+                    <p style="font-size: 1.2rem; line-height: 1.8;">Good communication skills are the ability to convey information:</p>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px;">
+                        <div class="attribute-pill">✓ EFFECTIVELY</div>
+                        <div class="attribute-pill">✓ ACCURATELY</div>
+                        <div class="attribute-pill">✓ CLEARLY</div>
+                        <div class="attribute-pill">✓ CONFIDENTLY</div>
+                        <div class="attribute-pill">✓ APPROPRIATELY</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- SECTION 3: IMPORTANCE -->
+            <div id="importance" class="section">
+                <h2 class="section-title">3. Importance of Communication</h2>
+                
+                <div class="importance-grid">
+                    <div class="importance-box">
+                        <h3 style="color: var(--success); font-size: 1.5rem; margin-bottom: 15px;"><span class="emoji">🤝</span>Enhances Good Relationships</h3>
+                        <ul class="checklist">
+                            <li>Builds trust and understanding</li>
+                            <li>Strengthens bonds with family and friends</li>
+                            <li>Improves teamwork and collaboration</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="importance-box">
+                        <h3 style="color: var(--success); font-size: 1.5rem; margin-bottom: 15px;"><span class="emoji">💼</span>Aids Career/Professional Life</h3>
+                        <ul class="checklist">
+                            <li>Essential for leadership roles</li>
+                            <li>Increases chances of promotion</li>
+                            <li>Improves presentation skills</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="importance-box">
+                        <h3 style="color: var(--success); font-size: 1.5rem; margin-bottom: 15px;"><span class="emoji">🕊️</span>Prevents Conflict</h3>
+                        <ul class="checklist">
+                            <li>Reduces misunderstandings</li>
+                            <li>Clarifies expectations</li>
+                            <li>Promotes mutual understanding</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="importance-box">
+                        <h3 style="color: var(--success); font-size: 1.5rem; margin-bottom: 15px;"><span class="emoji">🎩</span>Seem Respectable</h3>
+                        <ul class="checklist">
+                            <li>Commands respect from peers</li>
+                            <li>Demonstrates intelligence</li>
+                            <li>Builds credibility and trust</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- SECTION 4: ATTRIBUTES -->
+            <div id="attributes" class="section">
+                <h2 class="section-title">4. Attributes of Communication</h2>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">📝</span>1. Symbolic</h3>
+                    <p>Uses words, gestures, and symbols to represent ideas and meanings</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">🔄</span>2. Dynamic</h3>
+                    <p>Constantly changing and evolving; never static</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">🌍</span>3. Contextual</h3>
+                    <p>Influenced by situation, environment, and circumstances</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">📚</span>4. Informative/Educative</h3>
+                    <p>Serves to share knowledge, teach, and inform others</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">🎯</span>5. Purposive</h3>
+                    <p>Always has a purpose: to inform, entertain, persuade, or express emotion</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">🔧</span>6. Systematic</h3>
+                    <p>Follows an organized process with interconnected parts</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">🎭</span>7. Intentional & Unintentional</h3>
+                    <p>Can be deliberate or accidental</p>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title"><span class="emoji">🔄</span>8. Interactive & Transactional</h3>
+                    <p>Two-way process where participants both send and receive messages</p>
+                </div>
+            </div>
+            
+            <!-- SECTION 5: COMPONENTS -->
+            <div id="components" class="section">
+                <h2 class="section-title">5. Components of Communication</h2>
+                
+                <div class="elements-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                    <div class="element-box">
+                        <div class="element-icon">📍</div>
+                        <div class="element-label">CONTEXT</div>
+                        <p>The situation and environment where communication occurs</p>
+                    </div>
+                    <div class="element-box">
+                        <div class="element-icon">👥</div>
+                        <div class="element-label">PARTICIPANTS</div>
+                        <p>Sender and Receiver involved in the exchange</p>
+                    </div>
+                    <div class="element-box">
+                        <div class="element-icon">📡</div>
+                        <div class="element-label">CHANNEL</div>
+                        <p>The medium through which message is transmitted</p>
+                    </div>
+                    <div class="element-box">
+                        <div class="element-icon">💬</div>
+                        <div class="element-label">MESSAGE</div>
+                        <p>The actual information being communicated</p>
+                    </div>
+                    <div class="element-box">
+                        <div class="element-icon">🔁</div>
+                        <div class="element-label">FEEDBACK</div>
+                        <p>Response from receiver back to sender</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- SECTION 6: PROCESS -->
+            <div id="process" class="section">
+                <h2 class="section-title">6. The Communication Process</h2>
+                
+                <div class="process-stage" data-stage="STAGE 1">
+                    <h3 style="color: var(--success); font-size: 1.6rem; margin: 20px 0 15px;">💡 Ideation</h3>
+                    <p>Sender develops an idea, thought, or feeling they want to communicate</p>
+                </div>
+                
+                <div class="process-stage" data-stage="STAGE 2">
+                    <h3 style="color: var(--success); font-size: 1.6rem; margin: 20px 0 15px;">🔤 Encoding</h3>
+                    <p>Sender converts the idea into a form that can be transmitted (words, gestures, symbols)</p>
+                </div>
+                
+                <div class="process-stage" data-stage="STAGE 3">
+                    <h3 style="color: var(--success); font-size: 1.6rem; margin: 20px 0 15px;">📡 Channeling</h3>
+                    <p>Message is transmitted through a selected channel (direct or indirect)</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                        <div style="background: white; padding: 20px; border-radius: 10px;">
+                            <strong style="color: var(--secondary);">Direct Channel:</strong> Face-to-face, immediate feedback
+                        </div>
+                        <div style="background: white; padding: 20px; border-radius: 10px;">
+                            <strong style="color: var(--secondary);">Indirect Channel:</strong> Email, phone, social media
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="process-stage" data-stage="STAGE 4">
+                    <h3 style="color: var(--success); font-size: 1.6rem; margin: 20px 0 15px;">🔍 Decoding</h3>
+                    <p>Receiver receives and interprets the message, translating symbols back into meaning</p>
+                </div>
+                
+                <div class="process-stage" data-stage="STAGE 5">
+                    <h3 style="color: var(--success); font-size: 1.6rem; margin: 20px 0 15px;">🔁 Feedback</h3>
+                    <p>Receiver responds to the message, letting sender know it was received</p>
+                </div>
+            </div>
+            
+            <!-- SECTION 7: LEVELS -->
+            <div id="levels" class="section">
+                <h2 class="section-title">7. Levels of Communication</h2>
+                
+                <div class="level-card">
+                    <h3 style="color: var(--warning); font-size: 1.8rem; margin-bottom: 15px;"><span class="emoji">🧠</span>Level 1: Intrapersonal (Within the Communicator)</h3>
+                    <p><strong>1 person</strong> - Communication with yourself; internal dialogue and self-talk</p>
+                    <p style="margin-top: 10px;"><em>Examples: Thinking, decision making, self-reflection</em></p>
+                </div>
+                
+                <div class="level-card">
+                    <h3 style="color: var(--warning); font-size: 1.8rem; margin-bottom: 15px;"><span class="emoji">👥</span>Level 2: Interpersonal (Outside the Communicator)</h3>
+                    <p><strong>2 people</strong> - Direct, face-to-face communication between two people</p>
+                    <p style="margin-top: 10px;"><em>Examples: Conversation, job interview, phone call</em></p>
+                </div>
+                
+                <div class="level-card">
+                    <h3 style="color: var(--warning); font-size: 1.8rem; margin-bottom: 15px;"><span class="emoji">👨‍👩‍👧‍👦</span>Level 3: Group Communication</h3>
+                    <p><strong>3-12 people</strong> - Communication among small group working toward common goal</p>
+                    <p style="margin-top: 10px;"><em>Examples: Team meeting, study group, committee</em></p>
+                </div>
+                
+                <div class="level-card">
+                    <h3 style="color: var(--warning); font-size: 1.8rem; margin-bottom: 15px;"><span class="emoji">🎤</span>Level 4: Public Communication</h3>
+                    <p><strong>Above 12 people</strong> - Communication from one person to large audience</p>
+                    <p style="margin-top: 10px;"><em>Examples: Public speeches, lectures, presentations</em></p>
+                </div>
+            </div>
+            
+            <!-- SECTION 8: BARRIERS -->
+            <div id="barriers" class="section">
+                <h2 class="section-title">8. Barriers to Communication</h2>
+                
+                <div class="barrier-box">
+                    <h3 class="barrier-title">🚧 1. Physical Barriers</h3>
+                    <ul class="checklist">
+                        <li>Environmental noise</li>
+                        <li>No internet connection</li>
+                        <li>Distance and poor signal</li>
+                        <li>Technical problems</li>
+                    </ul>
+                </div>
+                
+                <div class="barrier-box">
+                    <h3 class="barrier-title">🗣️ 2. Language Barriers</h3>
+                    <ul class="checklist">
+                        <li>Different languages</li>
+                        <li>Jargon and technical language</li>
+                        <li>Figurative meaning of words (idioms, metaphors)</li>
+                        <li>Words with double meanings (Homophones: "their/there", Homonyms: "bark")</li>
+                    </ul>
+                </div>
+                
+                <div class="barrier-box">
+                    <h3 class="barrier-title">🌍 3. Intercultural Barriers</h3>
+                    <ul class="checklist">
+                        <li>Different cultural norms and values</li>
+                        <li>Non-verbal communication differences</li>
+                        <li>Communication style differences</li>
+                        <li>Stereotypes and prejudices</li>
+                    </ul>
+                </div>
+                
+                <div class="barrier-box">
+                    <h3 class="barrier-title">🧠 4. Social-Psychological Barriers</h3>
+                    <ul class="checklist">
+                        <li>Emotional barriers (anger, fear, stress)</li>
+                        <li>Perceptual barriers (stereotyping, bias)</li>
+                        <li>Psychological factors (low self-esteem, distrust)</li>
+                        <li>Status differences and power imbalances</li>
+                    </ul>
+                </div>
+                
+                <div class="barrier-box">
+                    <h3 class="barrier-title">🏢 5. Organizational Barriers</h3>
+                    <ul class="checklist">
+                        <li>Hierarchical structure (too many levels)</li>
+                        <li>Information overload</li>
+                        <li>Poor communication policies</li>
+                        <li>Organizational culture and silos</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- SUMMARY -->
+            <div id="summary" class="summary-box">
+                <h2>🎓 Key Takeaways</h2>
+                <div style="text-align: left; max-width: 800px; margin: 0 auto;">
+                    <p style="font-size: 1.2rem; margin: 20px 0;">✅ <strong>3 Elements:</strong> Sender, Receiver, Message</p>
+                    <p style="font-size: 1.2rem; margin: 20px 0;">✅ <strong>5 Components:</strong> Context, Participants, Channel, Message, Feedback</p>
+                    <p style="font-size: 1.2rem; margin: 20px 0;">✅ <strong>5-Stage Process:</strong> Ideation → Encoding → Channeling → Decoding → Feedback</p>
+                    <p style="font-size: 1.2rem; margin: 20px 0;">✅ <strong>4 Levels:</strong> Intrapersonal (1), Interpersonal (2), Group (3-12), Public (12+)</p>
+                    <p style="font-size: 1.2rem; margin: 20px 0;">✅ <strong>5 Barriers:</strong> Physical, Language, Intercultural, Social-Psychological, Organizational</p>
+                </div>
+                <p style="font-size: 1.4rem; margin-top: 40px; font-style: italic;">"Communication is a skill that can be learned and improved!"</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
